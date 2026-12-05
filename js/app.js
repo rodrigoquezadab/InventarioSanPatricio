@@ -19,7 +19,7 @@ const state = {
   principal: null    // id de la foto principal elegida en el formulario
 };
 
-try { if (localStorage.getItem("isp_vista") === "tabla") state.vista = "tabla"; } catch {}
+try { const v = localStorage.getItem("isp_vista"); if (v === "tabla" || v === "texto") state.vista = v; } catch {}
 
 // ---------- Utilidades ----------
 
@@ -64,6 +64,7 @@ function prepararFiltros() {
   );
   $("#v-tarjetas").addEventListener("click", () => cambiarVista("tarjetas"));
   $("#v-tabla").addEventListener("click", () => cambiarVista("tabla"));
+  $("#v-texto").addEventListener("click", () => cambiarVista("texto"));
 }
 
 function cambiarVista(v) {
@@ -96,7 +97,9 @@ function render() {
   $("#v-tarjetas").classList.toggle("activo", state.vista === "tarjetas");
   $("#v-tabla").classList.toggle("activo", state.vista === "tabla");
   $("#tarjetas").hidden = state.vista !== "tarjetas";
+  $("#v-texto").classList.toggle("activo", state.vista === "texto");
   $("#tabla-cont").hidden = state.vista !== "tabla";
+  $("#texto-cont").hidden = state.vista !== "texto";
 
   if (state.vista === "tarjetas") {
     $("#tarjetas").innerHTML = lista.map((a) => {
@@ -112,6 +115,12 @@ function render() {
         </div>
       </button>`;
     }).join("");
+  } else if (state.vista === "texto") {
+    $("#texto").innerHTML = lista.map((a) => `<tr data-id="${esc(a.id)}">${[
+      a.id, a.nombre, a.area, a.categoria, a.subcategoria, a.cantidad, a.colorLiturgico, a.estado, a.conservacion,
+      a.ubicacion, a.material, a.medidas, a.marcaOFabricante, a.procedencia, a.donante, a.fechaIngreso,
+      a.descripcion, a.observaciones, a.actualizado
+    ].map((v) => `<td>${esc(v)}</td>`).join("")}</tr>`).join("");
   } else {
     $("#tabla").innerHTML = lista.map((a) => {
       const f = fotoPrincipal(a);
@@ -286,7 +295,7 @@ function eventos() {
     const cerrar = e.target.closest("[data-cerrar]");
     if (cerrar) return cerrar.closest("dialog").close();
     const item = e.target.closest("[data-id]");
-    if (item && (item.closest("#tarjetas") || item.closest("#tabla"))) return abrirDetalle(item.dataset.id);
+    if (item && (item.closest("#tarjetas") || item.closest("#tabla") || item.closest("#texto"))) return abrirDetalle(item.dataset.id);
     const mini = e.target.closest("#d-miniaturas [data-foto]");
     if (mini) {
       const f = state.actual.fotos.find((x) => x.id === mini.dataset.foto);

@@ -31,6 +31,7 @@
     <div class="vista" role="group" aria-label="Vista">
       <button id="v-tarjetas" class="vista__btn activo" type="button">Tarjetas</button>
       <button id="v-tabla" class="vista__btn" type="button">Tabla</button>
+      <button id="v-texto" class="vista__btn" type="button">Texto</button>
     </div>
   </section>
 
@@ -44,6 +45,14 @@
           <tr><th>Foto</th><th>Código</th><th>Nombre</th><th>Categoría</th><th>Cant.</th><th>Color</th><th>Ubicación</th><th>Estado</th></tr>
         </thead>
         <tbody id="tabla"></tbody>
+      </table>
+    </div>
+    <div id="texto-cont" class="tabla-cont" hidden>
+      <table class="tabla tabla--texto">
+        <thead>
+          <tr><th>Código</th><th>Nombre</th><th>Área</th><th>Categoría</th><th>Tipo</th><th>Cant.</th><th>Color litúrgico</th><th>Estado</th><th>Conservación</th><th>Ubicación</th><th>Material</th><th>Medidas</th><th>Marca o fabricante</th><th>Procedencia</th><th>Donante</th><th>Fecha de ingreso</th><th>Descripción</th><th>Observaciones</th><th>Actualizado</th></tr>
+        </thead>
+        <tbody id="texto"></tbody>
       </table>
     </div>
     <p id="vacio" class="vacio" hidden>No hay artículos que coincidan con la búsqueda.</p>
