@@ -10,12 +10,13 @@ Proyecto: Inventario San Patricio (esta carpeta). Webapp para registrar los art�
 - Datos en data/articulos.json: 96 registros (171 unidades), códigos SAC-0001 a SAC-0096. Fotos reducidas en fotos/<código>/ (1600 px, más una miniatura _min de 480 px).
 - Fotos originales en «Imagenes elementos/», excluida en .gitignore.
 - Probado en navegador: crear, editar, subir foto y modo solo lectura funcionan.
+- Repositorio público en GitHub: https://github.com/rodrigoquezadab/InventarioSanPatricio (rama main).
+- GitHub Pages activo desde main, carpeta raíz: https://rodrigoquezadab.github.io/InventarioSanPatricio/. Revisado en escritorio y móvil: modo «Solo lectura», fotos, filtros, vista de tabla y fichas funcionan.
+- renombrar-imagenes.ps1 ya ejecutado: las fotos originales de «Imagenes elementos» tienen nombres descriptivos.
+- .claude/launch.json creado (name "inventario", npm start, puerto 3100).
 
 ## Lo que falta
-1. Inicializar git en esta carpeta, crear el repositorio PÚBLICO «InventarioSanPatricio» en GitHub (rodrigoquezadab), hacer el primer commit y push a main.
-2. Activar GitHub Pages desde la rama main, carpeta raíz. Abrir la URL publicada y revisar que cargue en modo «Solo lectura», con fotos, filtros, vista de tabla y fichas. Revisar también en móvil.
-3. Ejecutar renombrar-imagenes.ps1 si todavía no se ha hecho. Renombra las fotos originales de «Imagenes elementos» según los elementos de las listas y no afecta a la app.
-4. Crear .claude/launch.json con: name "inventario", runtimeExecutable "npm", runtimeArgs ["start"], port 3100.
+Nada de lo técnico. Solo quedan los datos por confirmar.
 
 ## Datos que Rodrigo debe confirmar
 No cambiarlos sin preguntar; también están en PROGRESO.md.
