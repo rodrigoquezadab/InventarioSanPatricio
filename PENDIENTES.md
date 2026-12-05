@@ -7,7 +7,7 @@ Proyecto: Inventario San Patricio (esta carpeta). Webapp para registrar los art�
 - server.js (Express, puerto 3100) para editar en local. Rutas: GET /api/estado, POST /api/articulos, PUT /api/articulos/:id y POST /api/articulos/:id/fotos.
 - No existe borrado desde la app, ni en la interfaz ni en el servidor. Lo que ya no está se marca como «Dado de baja».
 - Sin servidor (GitHub Pages) la app detecta que no hay API y queda en «Solo lectura».
-- Datos en data/articulos.json: 96 registros (171 unidades), códigos SAC-0001 a SAC-0096. Fotos reducidas en fotos/<código>/ (1600 px, más una miniatura _min de 480 px).
+- Datos en data/articulos.json: 100 registros (201 unidades), códigos SAC-0001 a SAC-0100. Fotos reducidas en fotos/<código>/ (1600 px, más una miniatura _min de 480 px).
 - Fotos originales en «Imagenes elementos/», excluida en .gitignore.
 - Probado en navegador: crear, editar, subir foto y modo solo lectura funcionan.
 - Repositorio público en GitHub: https://github.com/rodrigoquezadab/InventarioSanPatricio (rama main).
@@ -19,11 +19,12 @@ Proyecto: Inventario San Patricio (esta carpeta). Webapp para registrar los art�
 Nada de lo técnico. Solo quedan los datos por confirmar.
 
 ## Datos que Rodrigo debe confirmar
-No cambiarlos sin preguntar; también están en PROGRESO.md.
+No cambiarlos sin preguntar; también están en PROGRESO.md. Los artículos con dudas están en el área «Por revisar» (prefijo REV para los nuevos; los ya registrados conservan su código SAC). Al confirmarlos, se devuelven a su área.
 - Estolas de la Virgen: en la lista se lee «12».
 - Qué foto corresponde a portacirios, pedestales portavelas y portavelas.
 - Qué son el recipiente dorado con tapa y cruz, los recipientes metálicos con tapa, el recipiente con asas y los cuencos.
 - Título del libro de tapa turquesa y cantidades de los libros que aparecen en varias fotos.
+- Lista completa de estolas y objetos (SAC-0097 a SAC-0100): si los 2 ambones de madera son los atriles SAC-0094 y SAC-0095; si las 10 palias incluyen SAC-0026; si los 12 purificadores y 6 corporales incluyen los de la bandeja SAC-0027.
 - A todos se les puso estado «En uso»; ubicación, material y conservación están vacíos.
 
 ## Más adelante (no ahora)

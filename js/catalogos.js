@@ -4,7 +4,8 @@
 // ==========================================================================
 
 const AREAS = [
-  { nombre: "Sacristía", prefijo: "SAC" }
+  { nombre: "Sacristía", prefijo: "SAC" },
+  { nombre: "Por revisar", prefijo: "REV" }
 ];
 
 const CATEGORIAS = {
