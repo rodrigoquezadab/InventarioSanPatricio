@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inventario San Patricio</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="cabecera__titulo">
+      <span class="cabecera__cruz" aria-hidden="true">✠</span>
+      <div>
+        <h1>Inventario San Patricio</h1>
+        <p>Parroquia San Patricio · Registro de artículos</p>
+      </div>
+    </div>
+    <div class="cabecera__acciones">
+      <span id="modo" class="modo"></span>
+      <button id="btn-respaldo" class="btn btn--sec solo-edicion" type="button">Descargar respaldo</button>
+      <button id="btn-agregar" class="btn btn--pri solo-edicion" type="button">+ Agregar artículo</button>
+    </div>
+  </header>
+
+  <section class="barra" aria-label="Búsqueda y filtros">
+    <input id="buscar" class="campo campo--buscar" type="search" placeholder="Buscar por nombre, código, ubicación, observaciones…" autocomplete="off">
+    <select id="f-area" class="campo" aria-label="Área"></select>
+    <select id="f-categoria" class="campo" aria-label="Categoría"></select>
+    <select id="f-estado" class="campo" aria-label="Estado"></select>
+    <select id="f-color" class="campo" aria-label="Color litúrgico"></select>
+    <div class="vista" role="group" aria-label="Vista">
+      <button id="v-tarjetas" class="vista__btn activo" type="button">Tarjetas</button>
+      <button id="v-tabla" class="vista__btn" type="button">Tabla</button>
+    </div>
+  </section>
+
+  <p id="conteo" class="conteo"></p>
+
+  <main>
+    <div id="tarjetas" class="tarjetas"></div>
+    <div id="tabla-cont" class="tabla-cont" hidden>
+      <table class="tabla">
+        <thead>
+          <tr><th>Foto</th><th>Código</th><th>Nombre</th><th>Categoría</th><th>Cant.</th><th>Color</th><th>Ubicación</th><th>Estado</th></tr>
+        </thead>
+        <tbody id="tabla"></tbody>
+      </table>
+    </div>
+    <p id="vacio" class="vacio" hidden>No hay artículos que coincidan con la búsqueda.</p>
+  </main>
+
+  <!-- Ficha de detalle -->
+  <dialog id="detalle" class="modal">
+    <div class="modal__cab">
+      <div>
+        <span id="d-codigo" class="codigo"></span>
+        <h2 id="d-nombre"></h2>
+      </div>
+      <button class="cerrar" type="button" data-cerrar aria-label="Cerrar">×</button>
+    </div>
+    <div class="detalle">
+      <div class="galeria">
+        <div id="d-foto" class="galeria__principal"></div>
+        <div id="d-miniaturas" class="galeria__minis"></div>
+      </div>
+      <div>
+        <dl id="d-datos" class="datos"></dl>
+        <div id="d-textos"></div>
+      </div>
+    </div>
+    <div class="modal__pie solo-edicion">
+      <button id="d-editar" class="btn btn--pri" type="button">Editar</button>
+    </div>
+  </dialog>
+
+  <!-- Formulario -->
+  <dialog id="formulario" class="modal">
+    <form id="form" method="dialog">
+      <div class="modal__cab">
+        <h2 id="f-titulo">Nuevo artículo</h2>
+        <button class="cerrar" type="button" data-cerrar aria-label="Cerrar">×</button>
+      </div>
+      <div class="form">
+        <label>Código<input name="id" class="campo" readonly></label>
+        <label class="ancho2">Nombre *<input name="nombre" class="campo" required></label>
+        <label>Área<select name="area" class="campo"></select></label>
+        <label>Categoría<select name="categoria" class="campo"></select></label>
+        <label>Tipo<input name="subcategoria" class="campo" list="lista-tipos"></label>
+        <label>Cantidad<input name="cantidad" class="campo" type="number" min="0" value="1"></label>
+        <label>Color litúrgico<select name="colorLiturgico" class="campo"></select></label>
+        <label>Estado<select name="estado" class="campo"></select></label>
+        <label>Conservación<select name="conservacion" class="campo"></select></label>
+        <label class="ancho2">Ubicación<input name="ubicacion" class="campo" placeholder="Ej: Armario de casullas, cajón 2"></label>
+        <label>Material<input name="material" class="campo"></label>
+        <label>Medidas<input name="medidas" class="campo"></label>
+        <label>Marca o fabricante<input name="marcaOFabricante" class="campo"></label>
+        <label>Procedencia<select name="procedencia" class="campo"></select></label>
+        <label>Donante<input name="donante" class="campo"></label>
+        <label>Fecha de ingreso<input name="fechaIngreso" class="campo" type="date"></label>
+        <label class="ancho3">Descripción<textarea name="descripcion" class="campo" rows="3"></textarea></label>
+        <label class="ancho3">Observaciones<textarea name="observaciones" class="campo" rows="3"></textarea></label>
+
+        <div class="ancho3 fotos-form">
+          <span class="etiqueta">Fotos</span>
+          <div id="f-fotos" class="fotos-form__lista"></div>
+          <label class="btn btn--sec subir">+ Agregar fotos
+            <input id="f-subir" type="file" accept="image/*" multiple hidden>
+          </label>
+          <p class="ayuda">Las fotos se reducen antes de guardarlas. Toca una foto para dejarla como principal.</p>
+        </div>
+      </div>
+      <datalist id="lista-tipos"></datalist>
+      <div class="modal__pie">
+        <span id="f-msg" class="msg"></span>
+        <button class="btn btn--sec" type="button" data-cerrar>Cancelar</button>
+        <button class="btn btn--pri" type="submit" value="guardar">Guardar</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Foto ampliada -->
+  <dialog id="visor" class="visor">
+    <button class="cerrar cerrar--visor" type="button" data-cerrar aria-label="Cerrar">×</button>
+    <img id="visor-img" alt="">
+  </dialog>
+
+  <div id="aviso" class="aviso" role="status" hidden></div>
+
+  <script src="js/catalogos.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
