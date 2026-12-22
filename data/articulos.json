@@ -18,10 +18,25 @@
     "estado": "En uso",
     "descripcion": "",
     "observaciones": "Lista manuscrita de ornamentos.",
-    "fotos": [],
+    "fotos": [
+      {
+        "id": "SAC-0001_01",
+        "archivo": "fotos/SAC-0001/SAC-0001_01.jpg",
+        "miniatura": "fotos/SAC-0001/SAC-0001_01_min.jpg",
+        "nombre": "",
+        "principal": true
+      },
+      {
+        "id": "SAC-0001_02",
+        "archivo": "fotos/SAC-0001/SAC-0001_02.jpg",
+        "miniatura": "fotos/SAC-0001/SAC-0001_02_min.jpg",
+        "nombre": "",
+        "principal": false
+      }
+    ],
     "historial": [],
     "creado": "2026-12-05",
-    "actualizado": "2026-12-05"
+    "actualizado": "2026-12-22"
   },
   {
     "id": "SAC-0002",
@@ -42,10 +57,25 @@
     "estado": "En uso",
     "descripcion": "",
     "observaciones": "Lista manuscrita de ornamentos.",
-    "fotos": [],
+    "fotos": [
+      {
+        "id": "SAC-0002_01",
+        "archivo": "fotos/SAC-0002/SAC-0002_01.jpg",
+        "miniatura": "fotos/SAC-0002/SAC-0002_01_min.jpg",
+        "nombre": "",
+        "principal": true
+      },
+      {
+        "id": "SAC-0002_02",
+        "archivo": "fotos/SAC-0002/SAC-0002_02.jpg",
+        "miniatura": "fotos/SAC-0002/SAC-0002_02_min.jpg",
+        "nombre": "",
+        "principal": false
+      }
+    ],
     "historial": [],
     "creado": "2026-12-05",
-    "actualizado": "2026-12-05"
+    "actualizado": "2026-12-22"
   },
   {
     "id": "SAC-0003",
@@ -66,10 +96,18 @@
     "estado": "En uso",
     "descripcion": "",
     "observaciones": "Lista manuscrita de ornamentos.",
-    "fotos": [],
+    "fotos": [
+      {
+        "id": "SAC-0003_01",
+        "archivo": "fotos/SAC-0003/SAC-0003_01.jpg",
+        "miniatura": "fotos/SAC-0003/SAC-0003_01_min.jpg",
+        "nombre": "",
+        "principal": true
+      }
+    ],
     "historial": [],
     "creado": "2026-12-05",
-    "actualizado": "2026-12-05"
+    "actualizado": "2026-12-22"
   },
   {
     "id": "SAC-0004",
@@ -90,10 +128,18 @@
     "estado": "En uso",
     "descripcion": "",
     "observaciones": "Lista manuscrita de ornamentos.",
-    "fotos": [],
+    "fotos": [
+      {
+        "id": "SAC-0004_01",
+        "archivo": "fotos/SAC-0004/SAC-0004_01.jpg",
+        "miniatura": "fotos/SAC-0004/SAC-0004_01_min.jpg",
+        "nombre": "",
+        "principal": true
+      }
+    ],
     "historial": [],
     "creado": "2026-12-05",
-    "actualizado": "2026-12-05"
+    "actualizado": "2026-12-22"
   },
   {
     "id": "SAC-0005",
@@ -114,10 +160,18 @@
     "estado": "En uso",
     "descripcion": "",
     "observaciones": "Lista manuscrita de ornamentos.",
-    "fotos": [],
+    "fotos": [
+      {
+        "id": "SAC-0005_01",
+        "archivo": "fotos/SAC-0005/SAC-0005_01.jpg",
+        "miniatura": "fotos/SAC-0005/SAC-0005_01_min.jpg",
+        "nombre": "",
+        "principal": true
+      }
+    ],
     "historial": [],
     "creado": "2026-12-05",
-    "actualizado": "2026-12-05"
+    "actualizado": "2026-12-22"
   },
   {
     "id": "SAC-0006",
@@ -138,10 +192,18 @@
     "estado": "En uso",
     "descripcion": "",
     "observaciones": "Lista manuscrita de ornamentos.",
-    "fotos": [],
+    "fotos": [
+      {
+        "id": "SAC-0006_01",
+        "archivo": "fotos/SAC-0006/SAC-0006_01.jpg",
+        "miniatura": "fotos/SAC-0006/SAC-0006_01_min.jpg",
+        "nombre": "",
+        "principal": true
+      }
+    ],
     "historial": [],
     "creado": "2026-12-05",
-    "actualizado": "2026-12-05"
+    "actualizado": "2026-12-22"
   },
   {
     "id": "SAC-0007",
@@ -162,10 +224,25 @@
     "estado": "En uso",
     "descripcion": "",
     "observaciones": "Lista manuscrita de ornamentos.",
-    "fotos": [],
+    "fotos": [
+      {
+        "id": "SAC-0007_01",
+        "archivo": "fotos/SAC-0007/SAC-0007_01.jpg",
+        "miniatura": "fotos/SAC-0007/SAC-0007_01_min.jpg",
+        "nombre": "",
+        "principal": true
+      },
+      {
+        "id": "SAC-0007_02",
+        "archivo": "fotos/SAC-0007/SAC-0007_02.jpg",
+        "miniatura": "fotos/SAC-0007/SAC-0007_02_min.jpg",
+        "nombre": "",
+        "principal": false
+      }
+    ],
     "historial": [],
     "creado": "2026-12-05",
-    "actualizado": "2026-12-05"
+    "actualizado": "2026-12-22"
   },
   {
     "id": "SAC-0008",
@@ -174,7 +251,7 @@
     "categoria": "Ornamentos",
     "subcategoria": "Casulla",
     "ubicacion": "",
-    "cantidad": 3,
+    "cantidad": 4,
     "material": "",
     "colorLiturgico": "Blanco",
     "medidas": "",
@@ -185,11 +262,40 @@
     "conservacion": "",
     "estado": "En uso",
     "descripcion": "",
-    "observaciones": "Lista manuscrita de ornamentos.",
-    "fotos": [],
+    "observaciones": "Lista manuscrita de ornamentos. La lista indica 3; en las fotos hay 4 distintas.",
+    "fotos": [
+      {
+        "id": "SAC-0008_01",
+        "archivo": "fotos/SAC-0008/SAC-0008_01.jpg",
+        "miniatura": "fotos/SAC-0008/SAC-0008_01_min.jpg",
+        "nombre": "",
+        "principal": true
+      },
+      {
+        "id": "SAC-0008_02",
+        "archivo": "fotos/SAC-0008/SAC-0008_02.jpg",
+        "miniatura": "fotos/SAC-0008/SAC-0008_02_min.jpg",
+        "nombre": "",
+        "principal": false
+      },
+      {
+        "id": "SAC-0008_03",
+        "archivo": "fotos/SAC-0008/SAC-0008_03.jpg",
+        "miniatura": "fotos/SAC-0008/SAC-0008_03_min.jpg",
+        "nombre": "",
+        "principal": false
+      },
+      {
+        "id": "SAC-0008_04",
+        "archivo": "fotos/SAC-0008/SAC-0008_04.jpg",
+        "miniatura": "fotos/SAC-0008/SAC-0008_04_min.jpg",
+        "nombre": "",
+        "principal": false
+      }
+    ],
     "historial": [],
     "creado": "2026-12-05",
-    "actualizado": "2026-12-05"
+    "actualizado": "2026-12-22"
   },
   {
     "id": "SAC-0009",
@@ -210,10 +316,18 @@
     "estado": "En uso",
     "descripcion": "",
     "observaciones": "Lista manuscrita de ornamentos.",
-    "fotos": [],
+    "fotos": [
+      {
+        "id": "SAC-0009_01",
+        "archivo": "fotos/SAC-0009/SAC-0009_01.jpg",
+        "miniatura": "fotos/SAC-0009/SAC-0009_01_min.jpg",
+        "nombre": "",
+        "principal": true
+      }
+    ],
     "historial": [],
     "creado": "2026-12-05",
-    "actualizado": "2026-12-05"
+    "actualizado": "2026-12-22"
   },
   {
     "id": "SAC-0010",
@@ -234,10 +348,25 @@
     "estado": "En uso",
     "descripcion": "",
     "observaciones": "Lista manuscrita de ornamentos.",
-    "fotos": [],
+    "fotos": [
+      {
+        "id": "SAC-0010_01",
+        "archivo": "fotos/SAC-0010/SAC-0010_01.jpg",
+        "miniatura": "fotos/SAC-0010/SAC-0010_01_min.jpg",
+        "nombre": "",
+        "principal": true
+      },
+      {
+        "id": "SAC-0010_02",
+        "archivo": "fotos/SAC-0010/SAC-0010_02.jpg",
+        "miniatura": "fotos/SAC-0010/SAC-0010_02_min.jpg",
+        "nombre": "",
+        "principal": false
+      }
+    ],
     "historial": [],
     "creado": "2026-12-05",
-    "actualizado": "2026-12-05"
+    "actualizado": "2026-12-22"
   },
   {
     "id": "SAC-0011",
@@ -418,7 +547,7 @@
   {
     "id": "SAC-0018",
     "nombre": "Cubre ambón blanco",
-    "area": "Sacristía",
+    "area": "Por revisar",
     "categoria": "Lienzos",
     "subcategoria": "Cubre ambón",
     "ubicacion": "",
@@ -433,11 +562,19 @@
     "conservacion": "",
     "estado": "En uso",
     "descripcion": "",
-    "observaciones": "Lista manuscrita de estolas, cubre ambones y objetos.",
-    "fotos": [],
+    "observaciones": "Lista manuscrita de estolas, cubre ambones y objetos. Confirmar que la foto corresponde a este cubre ambón.",
+    "fotos": [
+      {
+        "id": "SAC-0018_01",
+        "archivo": "fotos/SAC-0018/SAC-0018_01.jpg",
+        "miniatura": "fotos/SAC-0018/SAC-0018_01_min.jpg",
+        "nombre": "",
+        "principal": true
+      }
+    ],
     "historial": [],
     "creado": "2026-12-05",
-    "actualizado": "2026-12-05"
+    "actualizado": "2026-12-22"
   },
   {
     "id": "SAC-0019",
@@ -458,15 +595,23 @@
     "estado": "En uso",
     "descripcion": "",
     "observaciones": "Lista manuscrita de estolas, cubre ambones y objetos.",
-    "fotos": [],
+    "fotos": [
+      {
+        "id": "SAC-0019_01",
+        "archivo": "fotos/SAC-0019/SAC-0019_01.jpg",
+        "miniatura": "fotos/SAC-0019/SAC-0019_01_min.jpg",
+        "nombre": "",
+        "principal": true
+      }
+    ],
     "historial": [],
     "creado": "2026-12-05",
-    "actualizado": "2026-12-05"
+    "actualizado": "2026-12-22"
   },
   {
     "id": "SAC-0020",
     "nombre": "Cubre ambón rojo y morado",
-    "area": "Sacristía",
+    "area": "Por revisar",
     "categoria": "Lienzos",
     "subcategoria": "Cubre ambón",
     "ubicacion": "",
@@ -481,11 +626,19 @@
     "conservacion": "",
     "estado": "En uso",
     "descripcion": "",
-    "observaciones": "Lista manuscrita de estolas, cubre ambones y objetos.",
-    "fotos": [],
+    "observaciones": "Lista manuscrita de estolas, cubre ambones y objetos. Confirmar si es reversible: la foto muestra la cara roja, con el mismo diseño que el morado (SAC-0025).",
+    "fotos": [
+      {
+        "id": "SAC-0020_01",
+        "archivo": "fotos/SAC-0020/SAC-0020_01.jpg",
+        "miniatura": "fotos/SAC-0020/SAC-0020_01_min.jpg",
+        "nombre": "",
+        "principal": true
+      }
+    ],
     "historial": [],
     "creado": "2026-12-05",
-    "actualizado": "2026-12-05"
+    "actualizado": "2026-12-22"
   },
   {
     "id": "SAC-0021",
@@ -506,10 +659,18 @@
     "estado": "En uso",
     "descripcion": "",
     "observaciones": "Lista manuscrita de estolas, cubre ambones y objetos.",
-    "fotos": [],
+    "fotos": [
+      {
+        "id": "SAC-0021_01",
+        "archivo": "fotos/SAC-0021/SAC-0021_01.jpg",
+        "miniatura": "fotos/SAC-0021/SAC-0021_01_min.jpg",
+        "nombre": "",
+        "principal": true
+      }
+    ],
     "historial": [],
     "creado": "2026-12-05",
-    "actualizado": "2026-12-05"
+    "actualizado": "2026-12-22"
   },
   {
     "id": "SAC-0022",
@@ -586,7 +747,7 @@
   {
     "id": "SAC-0025",
     "nombre": "Cubre ambón morado",
-    "area": "Sacristía",
+    "area": "Por revisar",
     "categoria": "Lienzos",
     "subcategoria": "Cubre ambón",
     "ubicacion": "",
@@ -601,11 +762,19 @@
     "conservacion": "",
     "estado": "En uso",
     "descripcion": "",
-    "observaciones": "Lista manuscrita de estolas, cubre ambones y objetos.",
-    "fotos": [],
+    "observaciones": "Lista manuscrita de estolas, cubre ambones y objetos. Confirmar si la foto es la otra cara del rojo y morado (SAC-0020).",
+    "fotos": [
+      {
+        "id": "SAC-0025_01",
+        "archivo": "fotos/SAC-0025/SAC-0025_01.jpg",
+        "miniatura": "fotos/SAC-0025/SAC-0025_01_min.jpg",
+        "nombre": "",
+        "principal": true
+      }
+    ],
     "historial": [],
     "creado": "2026-12-05",
-    "actualizado": "2026-12-05"
+    "actualizado": "2026-12-22"
   },
   {
     "id": "SAC-0026",
@@ -1013,38 +1182,6 @@
     "actualizado": "2026-12-05"
   },
   {
-    "id": "SAC-0038",
-    "nombre": "Recipiente dorado con tapa y cruz",
-    "area": "Por revisar",
-    "categoria": "Vasos sagrados",
-    "subcategoria": "",
-    "ubicacion": "",
-    "cantidad": 1,
-    "material": "",
-    "colorLiturgico": "",
-    "medidas": "",
-    "marcaOFabricante": "",
-    "procedencia": "",
-    "donante": "",
-    "fechaIngreso": "",
-    "conservacion": "",
-    "estado": "En uso",
-    "descripcion": "",
-    "observaciones": "Registrado a partir de la foto; confirmar cantidad y detalles. Identificar qué es (¿copón?).",
-    "fotos": [
-      {
-        "id": "SAC-0038_01",
-        "archivo": "fotos/SAC-0038/SAC-0038_01.jpg",
-        "miniatura": "fotos/SAC-0038/SAC-0038_01_min.jpg",
-        "nombre": "",
-        "principal": true
-      }
-    ],
-    "historial": [],
-    "creado": "2026-12-05",
-    "actualizado": "2026-12-05"
-  },
-  {
     "id": "SAC-0039",
     "nombre": "Recipientes metálicos con tapa",
     "area": "Por revisar",
@@ -1238,10 +1375,10 @@
   },
   {
     "id": "SAC-0045",
-    "nombre": "Hisopo con mango de madera",
+    "nombre": "Campana de consagración dorada con cruz",
     "area": "Sacristía",
     "categoria": "Objetos de culto",
-    "subcategoria": "Acetre e hisopo",
+    "subcategoria": "Campanilla",
     "ubicacion": "",
     "cantidad": 1,
     "material": "",
@@ -1254,7 +1391,7 @@
     "conservacion": "",
     "estado": "En uso",
     "descripcion": "",
-    "observaciones": "Registrado a partir de la foto; confirmar cantidad y detalles.",
+    "observaciones": "Se toca con un mazo de madera.",
     "fotos": [
       {
         "id": "SAC-0045_01",
@@ -1266,7 +1403,7 @@
     ],
     "historial": [],
     "creado": "2026-12-05",
-    "actualizado": "2026-12-05"
+    "actualizado": "2026-12-22"
   },
   {
     "id": "SAC-0046",
@@ -1286,7 +1423,7 @@
     "conservacion": "",
     "estado": "En uso",
     "descripcion": "",
-    "observaciones": "Registrado a partir de la foto; confirmar cantidad y detalles.",
+    "observaciones": "Campanilla de mano.",
     "fotos": [
       {
         "id": "SAC-0046_01",
@@ -1298,7 +1435,7 @@
     ],
     "historial": [],
     "creado": "2026-12-05",
-    "actualizado": "2026-12-05"
+    "actualizado": "2026-12-22"
   },
   {
     "id": "SAC-0047",
@@ -3039,5 +3176,69 @@
     "historial": [],
     "creado": "2026-12-05",
     "actualizado": "2026-12-05"
+  },
+  {
+    "id": "SAC-0101",
+    "nombre": "Cubre ambón rojo",
+    "area": "Sacristía",
+    "categoria": "Lienzos",
+    "subcategoria": "Cubre ambón",
+    "ubicacion": "",
+    "cantidad": 1,
+    "material": "",
+    "colorLiturgico": "Rojo",
+    "medidas": "",
+    "marcaOFabricante": "",
+    "procedencia": "",
+    "donante": "",
+    "fechaIngreso": "",
+    "conservacion": "",
+    "estado": "En uso",
+    "descripcion": "",
+    "observaciones": "Registrado a partir de la foto. Con cruz, espiga y uvas.",
+    "fotos": [
+      {
+        "id": "SAC-0101_01",
+        "archivo": "fotos/SAC-0101/SAC-0101_01.jpg",
+        "miniatura": "fotos/SAC-0101/SAC-0101_01_min.jpg",
+        "nombre": "",
+        "principal": true
+      }
+    ],
+    "historial": [],
+    "creado": "2026-12-22",
+    "actualizado": "2026-12-22"
+  },
+  {
+    "id": "REV-0001",
+    "nombre": "Incensarios",
+    "area": "Por revisar",
+    "categoria": "Objetos de culto",
+    "subcategoria": "Incensario",
+    "ubicacion": "",
+    "cantidad": 2,
+    "material": "",
+    "colorLiturgico": "",
+    "medidas": "",
+    "marcaOFabricante": "",
+    "procedencia": "",
+    "donante": "",
+    "fechaIngreso": "",
+    "conservacion": "",
+    "estado": "En uso",
+    "descripcion": "",
+    "observaciones": "Se ven al fondo de otra foto, colgados en un soporte de bronce; confirmar cantidad y detalles. Falta una foto propia.",
+    "fotos": [
+      {
+        "id": "REV-0001_01",
+        "archivo": "fotos/REV-0001/REV-0001_01.jpg",
+        "miniatura": "fotos/REV-0001/REV-0001_01_min.jpg",
+        "nombre": "",
+        "principal": true
+      }
+    ],
+    "historial": [],
+    "creado": "2026-12-22",
+    "actualizado": "2026-12-22"
   }
 ]
