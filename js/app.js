@@ -19,7 +19,7 @@ const state = {
   principal: null    // id de la foto principal elegida en el formulario
 };
 
-try { const v = localStorage.getItem("isp_vista"); if (v === "tabla" || v === "texto") state.vista = v; } catch {}
+try { const v = localStorage.getItem("isp_vista"); if (v === "tabla" || v === "texto" || v === "sinimagen") state.vista = v; } catch {}
 
 // ---------- Utilidades ----------
 
@@ -65,6 +65,7 @@ function prepararFiltros() {
   $("#v-tarjetas").addEventListener("click", () => cambiarVista("tarjetas"));
   $("#v-tabla").addEventListener("click", () => cambiarVista("tabla"));
   $("#v-texto").addEventListener("click", () => cambiarVista("texto"));
+  $("#v-sinimagen").addEventListener("click", () => cambiarVista("sinimagen"));
 }
 
 function cambiarVista(v) {
@@ -76,6 +77,7 @@ function cambiarVista(v) {
 function filtrados() {
   const q = state.buscar.trim().toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
   return state.articulos.filter((a) => {
+    if (state.vista === "sinimagen" && (a.fotos || []).length) return false;
     if (state.area && a.area !== state.area) return false;
     if (state.categoria && a.categoria !== state.categoria) return false;
     if (state.estado && a.estado !== state.estado) return false;
@@ -96,12 +98,14 @@ function render() {
   $("#vacio").hidden = lista.length > 0;
   $("#v-tarjetas").classList.toggle("activo", state.vista === "tarjetas");
   $("#v-tabla").classList.toggle("activo", state.vista === "tabla");
-  $("#tarjetas").hidden = state.vista !== "tarjetas";
+  $("#v-sinimagen").classList.toggle("activo", state.vista === "sinimagen");
+  const enTarjetas = state.vista === "tarjetas" || state.vista === "sinimagen";
+  $("#tarjetas").hidden = !enTarjetas;
   $("#v-texto").classList.toggle("activo", state.vista === "texto");
   $("#tabla-cont").hidden = state.vista !== "tabla";
   $("#texto-cont").hidden = state.vista !== "texto";
 
-  if (state.vista === "tarjetas") {
+  if (enTarjetas) {
     $("#tarjetas").innerHTML = lista.map((a) => {
       const f = fotoPrincipal(a);
       return `<button class="tarjeta" type="button" data-id="${esc(a.id)}">
